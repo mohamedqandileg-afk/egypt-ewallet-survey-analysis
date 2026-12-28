@@ -1,0 +1,22 @@
+respondent_id,group,usage_status,transfer_limit,main_reason
+R01,Individual,Small amounts only,Up to 10000 EGP,Limits transfers to small amounts for safety
+R02,Individual,Do not use,None,Past wrong-number transfer with no recovery
+R03,Individual,Do not use,None,Fear of transferring to the wrong person
+R04,Individual,Do not use,None,Fear of transferring to the wrong person
+R05,Individual,Do not use,None,Fear of transferring to the wrong person
+R06,Merchant,Small amounts only,Small amounts only,Goes to bank for large amounts (loses a full day)
+R07,Merchant,Small amounts only,Small amounts only,Goes to bank for large amounts (loses a full day)
+R08,Merchant,Small amounts only,Small amounts only,Goes to bank for large amounts (loses a full day)
+R09,Merchant,Small amounts only,Small amounts only,Goes to bank for large amounts (loses a full day)
+R10,Merchant,Small amounts only,Small amounts only,Goes to bank for large amounts (loses a full day)
+R11,Truck Driver,Small amounts only,1000 to 10000 EGP,Limits transfers to 1000-10000 EGP max
+R12,Truck Driver,Small amounts only,1000 to 10000 EGP,Limits transfers to 1000-10000 EGP max
+R13,Truck Driver,Small amounts only,1000 to 10000 EGP,Limits transfers to 1000-10000 EGP max
+R14,Truck Driver,Small amounts only,1000 to 10000 EGP,Limits transfers to 1000-10000 EGP max
+R15,Truck Driver,Small amounts only,1000 to 10000 EGP,Limits transfers to 1000-10000 EGP max
+R16,Truck Driver,Small amounts only,1000 to 10000 EGP,Limits transfers to 1000-10000 EGP max
+R17,Truck Driver,Do not use,None,Does not use electronic transfers (unspecified reason)
+R18,Truck Driver,Do not use,None,Does not use electronic transfers (unspecified reason)
+R19,Truck Driver,Do not use,None,Does not use electronic transfers (unspecified reason)
+R20,Individual,Do not use,None,System froze mid-transfer; multi-day delay after complaint
+R21,Individual,Do not use,None,System froze mid-transfer; multi-day delay after complaint
